@@ -1,0 +1,7 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="1000" rx="40" fill="#DBEAFE"/>
+<rect x="55" y="55" width="690" height="890" rx="28" fill="#EFF6FF"/>
+<circle cx="400" cy="320" r="140" fill="#93C5FD"/>
+<path d="M180 800C180 654.771 297.771 537 443 537H357C502.229 537 620 654.771 620 800V860H180V800Z" fill="#60A5FA"/>
+<text x="400" y="915" text-anchor="middle" fill="#1E3A8A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Replace with your photo</text>
+</svg>
